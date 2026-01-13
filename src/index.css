@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #0f172a; /* navy-900 */
+  color: #f8fafc; /* slate-50 */
+}
+html {
+  scroll-behavior: smooth;
+}
